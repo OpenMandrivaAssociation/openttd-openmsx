@@ -2,12 +2,12 @@
 
 Name:           openttd-%{realname}
 Version:        0.4.2
-Release:        2
+Release:        3
 Summary:        OpenMSX music replacement set for OpenTTD
 
 Group:          Games/Strategy
 License:        GPLv2
-URL:            https://dev.openttdcoop.org/projects/openmsx
+URL:            https://github.com/OpenTTD/OpenMSX
 Source0:        https://cdn.openttd.org/openmsx-releases/%{version}/openmsx-%{version}-source.tar.xz
 # Mirror:
 #Source0:        https://github.com/OpenTTD/OpenMSX/archive/%{version}/%{realname}-%{version}-source.tar.gz
